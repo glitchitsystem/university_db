@@ -1,0 +1,29 @@
+{
+  "name": "university-db",
+  "version": "1.0.0",
+  "description": "University Class Registration Database System",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "setup": "node src/db-setup.js",
+    "reset": "node src/db-reset.js",
+    "generate-data": "node src/generate-data.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "university",
+    "database",
+    "sqlite",
+    "registration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sequelize": "^6.35.0",
+    "sqlite3": "^5.1.6",
+    "faker": "^6.6.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.1.0"
+  }
+}
