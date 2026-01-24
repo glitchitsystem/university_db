@@ -19,9 +19,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@faker-js/faker": "^8.4.1",
     "sequelize": "^6.35.0",
-    "sqlite3": "^5.1.6",
-    "faker": "^6.6.6"
+    "sqlite3": "^5.1.6"
   },
   "devDependencies": {
     "prettier": "^3.1.0"
